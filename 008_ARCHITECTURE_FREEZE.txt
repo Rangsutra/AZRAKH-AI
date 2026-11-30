@@ -1,0 +1,671 @@
+# 008_ARCHITECTURE_FREEZE.md
+
+---
+
+# AZRAKH LISTING AI ASSISTANT
+
+## Master Engineering Repository
+
+**Document ID:** DOC-008
+
+**Document Name:** Architecture Freeze
+
+**Repository Version:** 1.0.0
+
+**Document Version:** 1.0.0
+
+**Status:** LOCKED
+
+**Classification:** Permanent Engineering Authority
+
+**Author:** Azrakh AI Engineering Team
+
+**Purpose:** Defines every architectural decision that has been permanently frozen.
+
+---
+
+# Purpose
+
+This document records every architectural decision that has been approved and frozen.
+
+Future development must follow these decisions.
+
+Architecture may only change when:
+
+- A genuine engineering defect is discovered.
+- A documented architectural limitation blocks implementation.
+- The project owner explicitly approves a redesign.
+
+Feature requests must never cause architectural redesign.
+
+---
+
+# Architecture Status
+
+Status:
+
+✅ LOCKED
+
+Effective From:
+
+Version 1.0
+
+---
+
+# Core Philosophy
+
+AZRAKH LISTING AI ASSISTANT is an AI Employee.
+
+The system assists the user.
+
+The system never replaces the user's authority.
+
+The AI recommends.
+
+The human decides.
+
+---
+
+# AI Employee Principles
+
+The assistant must:
+
+- Never guess.
+- Never silently modify business data.
+- Never silently change profiles.
+- Explain recommendations.
+- Preserve every important decision.
+- Ask when uncertain.
+- Remain deterministic whenever possible.
+- Keep complete audit history.
+- Respect human overrides.
+- Never train itself from overrides.
+
+---
+
+# System Architecture
+
+The system is divided into independent modules.
+
+Module 1
+
+↓
+
+Product Intake
+
+↓
+
+Module 2
+
+↓
+
+Intelligence Engine
+
+↓
+
+Module 3
+
+↓
+
+Creative Asset Engine
+
+↓
+
+Module 4
+
+↓
+
+Quality Engine
+
+↓
+
+Module 5
+
+↓
+
+SEO & Listing
+
+↓
+
+Module 6
+
+↓
+
+Approval & Publishing
+
+Each module owns one responsibility.
+
+No module may perform another module's responsibilities.
+
+---
+
+# Product Rule
+
+Permanent Rule
+
+One Product
+
+=
+
+One Folder
+
+No exceptions.
+
+---
+
+# Vendor Images
+
+Permanent Rule
+
+Original vendor images:
+
+- Never modified
+- Never overwritten
+- Never deleted
+- Always preserved
+
+Vendor images remain the permanent reference.
+
+---
+
+# Product Blueprint
+
+Permanent Rule
+
+Every downstream module must consume the Product Blueprint.
+
+No downstream module may re-read:
+
+- product.txt
+- Vendor Images
+
+The Product Blueprint is the single source of truth.
+
+---
+
+# Blueprint Philosophy
+
+Blueprint
+
+↓
+
+Prompt Assembly
+
+↓
+
+Generation
+
+↓
+
+Quality
+
+↓
+
+SEO
+
+↓
+
+Publishing
+
+Everything flows from the Blueprint.
+
+---
+
+# Module Responsibilities
+
+## Module 1
+
+Owns:
+
+- Intake
+- Validation
+- Fingerprinting
+- SKU
+- Archive
+
+Does NOT own:
+
+- Analysis
+- Generation
+- SEO
+- Publishing
+
+---
+
+## Module 2
+
+Owns:
+
+- Text Intelligence
+- Vision Intelligence
+- Blueprint
+- Confidence
+
+Does NOT own:
+
+- Image Generation
+- Publishing
+- SEO
+
+---
+
+## Module 3
+
+Owns:
+
+- Publishing Profiles
+- Prompt Assembly
+- AI Providers
+- Generation
+
+Does NOT own:
+
+- SEO
+- Marketplace Upload
+- Quality Decisions
+
+---
+
+## Module 4
+
+Owns:
+
+- Quality Verification
+- Human Review
+- Retry Decisions
+
+---
+
+## Module 5
+
+Owns:
+
+- SEO
+- Listing Preparation
+- Marketplace Metadata
+
+---
+
+## Module 6
+
+Owns:
+
+- Approval Dashboard
+- Publishing
+- History
+- Asset Library
+
+---
+
+# Business Hierarchy
+
+Permanent
+
+Business
+
+↓
+
+Brand
+
+↓
+
+Marketplace Account
+
+↓
+
+Publishing Profile
+
+No additional hierarchy levels may be introduced.
+
+---
+
+# Publishing Profiles
+
+Publishing Profiles define:
+
+- Watermark
+- Publishing Plan
+- Prompt Library
+- Background
+- Pose
+- Quality Threshold
+- Destination Defaults
+- Marketplace Template
+- AI Provider Priority
+
+Profiles remain editable.
+
+Profiles never modify parent objects.
+
+---
+
+# Profile Resolution
+
+Resolution Order
+
+Business
+
+↓
+
+Brand
+
+↓
+
+Marketplace Account
+
+↓
+
+Publishing Profile
+
+↓
+
+Campaign
+
+↓
+
+Session Overrides (Future)
+
+↓
+
+Resolved Profile
+
+Future modules must only consume the Resolved Profile.
+
+---
+
+# Campaign Philosophy
+
+Campaigns are temporary.
+
+Campaigns never permanently modify Publishing Profiles.
+
+Campaign activation is reversible.
+
+---
+
+# AI Provider Architecture
+
+Providers are abstract.
+
+Supported providers:
+
+- OpenAI
+- Gemini
+- Claude
+- Local Models
+- Future Providers
+
+No business logic may depend on a specific provider.
+
+---
+
+# Provider Router
+
+The Provider Router:
+
+- Chooses providers
+- Determines fallback order
+- Produces routing results
+
+The Provider Router never executes generation.
+
+---
+
+# Prompt Intelligence
+
+Prompt Assembly is provider-independent.
+
+Prompt Intelligence:
+
+- Builds prompts
+- Resolves templates
+- Resolves fragments
+- Validates prompts
+- Produces Prompt Packages
+
+Prompt Assembly never calls AI providers.
+
+---
+
+# Generation
+
+Generation begins only after Prompt Assembly.
+
+Generation is provider-independent.
+
+Generation must preserve:
+
+- Prompt Package
+- Provider Request
+- Provider Response
+- Generated Asset
+- Execution Metadata
+
+---
+
+# Quality Philosophy
+
+There is no overall quality score.
+
+Every critical feature must independently score at least:
+
+90+
+
+Critical features include:
+
+- Color
+- Embroidery
+- Sleeve
+- Neckline
+- Fabric
+- Border
+- Dupatta
+- Back Neck
+
+---
+
+# Confidence Philosophy
+
+When confident:
+
+Proceed.
+
+When uncertain:
+
+Ask the user.
+
+Never guess.
+
+---
+
+# Human Overrides
+
+Overrides:
+
+- Logged
+- Auditable
+- Product-specific
+- Never train AI
+- Never lower thresholds globally
+
+---
+
+# Watermark Policy
+
+Watermarks never cause:
+
+- Product failure
+- Confidence reduction
+- Image rejection
+
+Watermarks are ignored during product understanding.
+
+---
+
+# Asset Philosophy
+
+Generated assets remain separate from Vendor Images.
+
+Vendor Images
+
+≠
+
+Generated Assets
+
+Both are preserved.
+
+---
+
+# Marketplace Philosophy
+
+Marketplace requirements must never be hardcoded.
+
+Marketplace behavior must come from:
+
+- Configuration
+- Database
+- Libraries
+
+Future marketplaces require configuration, not architectural redesign.
+
+---
+
+# Settings Philosophy
+
+Everything user-editable belongs in Settings.
+
+Examples:
+
+- Watermarks
+- Prompt Templates
+- Models
+- Backgrounds
+- Poses
+- Publishing Profiles
+- AI Providers
+- Marketplace Defaults
+
+---
+
+# Soft Delete Policy
+
+Objects are never permanently deleted.
+
+Inactive objects:
+
+- Hidden
+- Preserved
+- Recoverable
+
+---
+
+# Versioning
+
+Everything important must be versioned.
+
+Including:
+
+- Blueprints
+- Prompts
+- Templates
+- Profiles
+- Libraries
+- Providers
+- Configuration
+- Documentation
+
+---
+
+# Performance Target
+
+Primary hardware target:
+
+Intel i3-4005U
+
+6 GB RAM
+
+SSD
+
+The system must remain responsive on this hardware.
+
+---
+
+# Development Rules
+
+Future contributors must:
+
+- Never redesign frozen architecture.
+- Never bypass the Product Blueprint.
+- Never hardcode business rules.
+- Never merge module responsibilities.
+- Never introduce provider-specific logic into shared modules.
+- Never remove audit history.
+- Never remove deterministic behavior.
+
+---
+
+# Future Architecture
+
+Future improvements belong to Version 2 unless they fix architectural defects.
+
+Examples:
+
+- Marketplace Intelligence
+- Knowledge Engine
+- Trend Detection
+- Prompt Analytics
+- Provider Cost Analytics
+- Smart Retry Policies
+- Prompt Sandbox
+
+These features must not delay Version 1.
+
+---
+
+# Frozen Components
+
+The following are permanently frozen:
+
+✅ Module 1
+
+✅ Module 2
+
+✅ WP3A
+
+✅ WP3B
+
+✅ WP3C
+
+✅ WP3D
+
+---
+
+# Current Development Target
+
+Current Module:
+
+Module 3
+
+Current Working Package:
+
+WP3E
+
+Generation Engine
+
+Architecture beyond this point must follow every rule in this document.
+
+---
+
+# Revision History
+
+| Version | Date | Description |
+|----------|------|-------------|
+| 1.0.0 | Initial Release | Canonical Architecture Freeze created. |
+
+---
+
+# Next Required Document
+
+**009_DATABASE_ARCHITECTURE.md**
+
+This document defines the permanent database architecture, relationships, migration strategy, indexing standards, and ownership rules.
